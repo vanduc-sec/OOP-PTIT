@@ -52,6 +52,7 @@
 | [J04016](J04016.java) | [TÍCH HAI ĐỐI TƯỢNG MA TRẬN](J04016.java) |
 | [J07001](J07001.java) | [ĐỌC FILE VĂN BẢN](J07001.java) |
 | [J07002](J07002.java) | [TÍNH TỔNG](J07002.java) |
+| [J07003](J07003.java) | [TÁCH ĐÔI VÀ TÍNH TỔNG](J07003.java) |
 | [J07004](J07004.java) | [SỐ KHÁC NHAU TRONG FILE - 1](J07004.java) |
 | [J07005](J07005.java) | [SỐ KHÁC NHAU TRONG FILE - 2](J07005.java) |
 | [J07007](J07007.java) | [LIỆT KÊ TỪ KHÁC NHAU](J07007.java) |
