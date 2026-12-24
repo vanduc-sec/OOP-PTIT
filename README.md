@@ -34,6 +34,7 @@
 | [J03015](J03015.java) | [HIỆU SỐ NGUYÊN LỚN - 2](J03015.java) |
 | [J03016](J03016.java) | [CHIA HẾT CHO 11](J03016.java) |
 | [J03017](J03017.java) | [LOẠI BỎ “100”](J03017.java) |
+| [J03040](J03040.java) | [BIỂN SỐ ĐẸP](J03040.java) |
 | [J04001](J04001.java) | [KHAI BÁO LỚP POINT](J04001.java) |
 | [J04002](J04002.java) | [KHAI BÁO LỚP HÌNH CHỮ NHẬT](J04002.java) |
 | [J04003](J04003.java) | [PHÂN SỐ](J04003.java) |
