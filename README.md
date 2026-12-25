@@ -51,6 +51,7 @@
 | [J04014](J04014.java) | [TÍNH TOÁN PHÂN SỐ](J04014.java) |
 | [J04015](J04015.java) | [TÍNH THU NHẬP GIÁO VIÊN](J04015.java) |
 | [J04016](J04016.java) | [TÍCH HAI ĐỐI TƯỢNG MA TRẬN](J04016.java) |
+| [J05005](J05005.java) | [DANH SÁCH ĐỐI TƯỢNG SINH VIÊN - 3](J05005.java) |
 | [J07001](J07001.java) | [ĐỌC FILE VĂN BẢN](J07001.java) |
 | [J07002](J07002.java) | [TÍNH TỔNG](J07002.java) |
 | [J07003](J07003.java) | [TÁCH ĐÔI VÀ TÍNH TỔNG](J07003.java) |
