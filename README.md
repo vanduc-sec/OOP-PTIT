@@ -54,6 +54,7 @@
 | [J05005](J05005.java) | [DANH SÁCH ĐỐI TƯỢNG SINH VIÊN - 3](J05005.java) |
 | [J05011](J05011.java) | [TÍNH GIỜ](J05011.java) |
 | [J06001](J06001.java) | [TÍNH TOÁN HÓA ĐƠN BÁN QUẦN ÁO](J06001.java) |
+| [J06003](J06003.java) | [QUẢN LÝ BÀI TẬP NHÓM – 1](J06003.java) |
 | [J07001](J07001.java) | [ĐỌC FILE VĂN BẢN](J07001.java) |
 | [J07002](J07002.java) | [TÍNH TỔNG](J07002.java) |
 | [J07003](J07003.java) | [TÁCH ĐÔI VÀ TÍNH TỔNG](J07003.java) |
